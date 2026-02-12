@@ -1,0 +1,22 @@
+{
+    "clients": [
+        {
+          "id": 1,
+          "nom": "clients 1",
+          "adresse": "Adresse 1",
+          "tel": "78977981"      
+        },
+        {
+          "id": 2,
+          "nom": "clients 2",
+          "adresse": "Adresse 3",
+          "tel": "788977981"    
+        },
+        {
+         "id": 3,
+         "nom": "clients 3",
+         "adresse": "Adresse 3",
+         "tel": "780977981"     
+        }
+    ]
+}
